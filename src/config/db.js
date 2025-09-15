@@ -13,7 +13,7 @@ const connectDB = () => {
     .then(()=>{
         console.log("connected to DB");
     })
-    .catch(()=>{
+    .catch((error)=>{
         console.log("connection error:",error);
     });
 };
